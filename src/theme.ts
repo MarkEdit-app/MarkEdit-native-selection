@@ -15,10 +15,10 @@ export const nativeSelectionTheme = EditorView.theme({
     pointerEvents: 'none',
     visibility: 'hidden',
   },
-  '&.cm-focused:not(.cm-shapedCursorEnabled) > .cm-scroller > .cm-md-cursorLayer .cm-cursor': {
+  '&.cm-focused:focus-within:not(.cm-shapedCursorEnabled) > .cm-scroller > .cm-md-cursorLayer .cm-cursor': {
     display: 'block !important',
   },
-  '&.cm-focused:not(.cm-shapedCursorEnabled) > .cm-scroller > .cm-md-cursorLayer': {
+  '&.cm-focused:focus-within:not(.cm-shapedCursorEnabled) > .cm-scroller > .cm-md-cursorLayer': {
     visibility: 'visible',
     animation: 'cm-md-cursor-blink infinite',
   },
